@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "761433827768",
+    "project_id": "markethub-a5dad",
+    "storage_bucket": "markethub-a5dad.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:761433827768:android:956ffeba8f2ee8c048c74d",
+        "android_client_info": {
+          "package_name": "com.example.markethub"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC8asaVO_3DhtW20f9bru36ehukzLjLlb8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -12,3 +12,6 @@ val Pink40 = Color(0xFF7D5260)
 val Orange22 = Color(0xFFA93001)
 
 val Orange23 = Color(0xFFEF3221)
+
+val White = Color(0xFFFFFFFF)
+

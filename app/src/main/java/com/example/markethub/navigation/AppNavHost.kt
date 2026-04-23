@@ -1,18 +1,22 @@
-package com.navigation
+package com.example.markethub.navigation
 
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.navigation.NavHostController
+import androidx.navigation.NavType
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
+import androidx.navigation.navArgument
 import com.example.markethub.ui.screens.about.AboutScreen
 import com.example.markethub.ui.screens.auth.LoginScreen
 import com.example.markethub.ui.screens.auth.RegisterScreen
 import com.example.markethub.ui.screens.home.HomeScreen
 import com.example.markethub.ui.screens.onboarding.OnboardingScreen
 import com.example.markethub.ui.screens.service.ServiceScreen
-
+import com.example.markethub.ui.screens.products.AddProductScreen
+import com.example.markethub.ui.screens.products.ViewProductScreen
+import com.example.markethub.ui.screens.products.UpdateProductScreen
 
 @Composable
 fun AppNavHost(
@@ -48,7 +52,20 @@ fun AppNavHost(
             ServiceScreen(navController)
         }
 
+        composable(ROUTE_ADD_PRODUCT) {
+            AddProductScreen(navController)
+        }
 
+        composable(ROUTE_VIEW_PRODUCTS) {
+            ViewProductScreen(navController)
+        }
 
+        composable(
+            ROUTE_UPDATE_PRODUCT,
+            arguments = listOf(navArgument("productId") { type = NavType.StringType })
+        ) { backStackEntry ->
+            val productId = backStackEntry.arguments?.getString("productId")!!
+            UpdateProductScreen(navController, productId)
+        }
     }
 }
