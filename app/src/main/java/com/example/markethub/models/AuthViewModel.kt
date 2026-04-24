@@ -6,6 +6,8 @@ import androidx.navigation.NavController
 import com.example.markethub.navigation.ROUT_HOME
 import com.example.markethub.navigation.ROUT_ONBOARDING
 import com.example.markethub.navigation.ROUT_REGISTER
+import com.google.firebase.auth.FirebaseAuth
+import com.google.firebase.database.FirebaseDatabase
 
 
 class AuthViewModel(var navController: NavController, var context: Context){

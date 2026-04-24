@@ -2,11 +2,8 @@ package com.example.markethub.ui.screens.products
 
 import ProductViewModel
 import androidx.compose.foundation.background
-import androidx.compose.foundation.border
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.LazyColumn
-import androidx.compose.foundation.lazy.items
-import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Add
@@ -30,11 +27,8 @@ import coil.compose.AsyncImage
 import com.example.markethub.navigation.ROUT_HOME
 import com.example.markethub.ui.theme.Orange23
 import com.example.markethub.ui.theme.White
-import com.androidx.megamart.data.ProductViewModel
 import com.androidx.megamart.models.Product
-import com.androidx.megamart.navigation.ROUT_HOME
-import com.androidx.megamart.ui.theme.newOrange
-import com.androidx.megamart.ui.theme.newWhite
+
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun ViewProductScreen(navController: NavController) {
